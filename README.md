@@ -1,4 +1,4 @@
-# Financial Portfolio & Risk Intelligence Platform
+# Piattaforma di analisi dei portafogli finanziari e dei rischi
 
 Una piattaforma web per il monitoraggio di portafogli finanziari, sviluppata con Python, progettata per integrare dati di mercato, analisi finanziaria e misurazione del rischio.
 
